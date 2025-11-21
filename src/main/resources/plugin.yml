@@ -1,0 +1,52 @@
+name: UselessPlugin
+version: '${project.version}'
+main: com.shadow.useless.UselessPlugin
+api-version: '1.21'
+authors: [Shadow]
+description: A plugin full of useless and chaotic features.
+
+commands:
+  clutch:
+    description: Teleports you up and gives you one item to survive.
+    usage: /clutch
+  pain:
+    description: Sets your max health to 0.5 hearts.
+    usage: /pain
+  straightdown:
+    description: Removes blocks below you.
+    usage: /straightdown
+  fakeop:
+    description: Trolls a player with fake OP messages.
+    usage: /fakeop <player>
+  baby:
+    description: Makes you tiny.
+    usage: /baby
+  giant:
+    description: Makes you huge.
+    usage: /giant
+  beans:
+    description: Fills your inventory with beans.
+    usage: /beans
+  mobshaming:
+    description: Spawns a judging villager.
+    usage: /mobshaming <player>
+  uselessitems:
+    description: Opens a GUI or gives useless items.
+    usage: /uselessitems
+  toggleoneblock:
+    description: Toggles One Block at a Time mode.
+    usage: /toggleoneblock
+  togglemoon:
+    description: Toggles Moon Physics mode.
+    usage: /togglemoon
+  chaos:
+    description: Triggers a random chaos event.
+    usage: /chaos
+  fakeban:
+    description: Kicks a player with a fake ban message.
+    usage: /fakeban <player>
+
+permissions:
+  useless.admin:
+    description: Allows use of all useless commands.
+    default: op

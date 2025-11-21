@@ -1,0 +1,37 @@
+# UselessPlugin Configuration
+
+# UselessPlugin Configuration
+# Server-side chaos plugin for Paper/Spigot 1.21.1+
+
+# Interval for automatic Chaos Events in seconds (default: 300 = 5 minutes)
+# Set to 0 to disable automatic events (manual /chaos still works)
+chaos-interval: 300
+
+# Enable/Disable specific chaos events
+events:
+  inventory-salad: true
+  falling-floor: true
+  fake-lag: true
+  random-yeet: true
+  mob-swap: true
+  anti-gravity: true
+  sound-spam: true
+
+# Enable/Disable special mob spawns
+mobs:
+  diamond-chickens: true
+  ghost-cows: true
+  speedy-turtles: true
+  long-zombies: true
+  love-creepers: true
+
+# Enable/Disable random mechanics
+mechanics:
+  slippery-hands: true
+  explosive-mining: true
+  mob-stacking: true
+
+# Performance settings
+performance:
+  # How often (in ticks) to run armor/item effect checks (default: 20 = 1 second)
+  task-interval: 20
